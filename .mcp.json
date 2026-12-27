@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "geoaipilot-font-finder": { "type": "http", "url": "https://fonts.geoaipilot.com/mcp" }
+  }
+}

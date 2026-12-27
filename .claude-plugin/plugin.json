@@ -1,0 +1,15 @@
+{
+  "name": "geoaipilot-font-finder",
+  "displayName": "Font Finder for Google Fonts by GEOAIPilot",
+  "version": "1.0.0",
+  "description": "Find a free font, see which fonts a website loads, and fix how it loads them in your code. Not affiliated with or endorsed by Google.",
+  "author": { "name": "GEOAIPilot by Secular Labs", "url": "https://geoaipilot.com" },
+  "homepage": "https://geoaipilot.com/connectors/fonts",
+  "repository": "https://github.com/Secular-Labs/geoaipilot-font-finder-plugin",
+  "license": "MIT",
+  "keywords": ["fonts", "typography", "web-fonts", "css", "page-speed"],
+  "documentationUrl": "https://geoaipilot.com/connectors/fonts",
+  "supportUrl": "https://geoaipilot.com/contact#support",
+  "privacyPolicyUrl": "https://geoaipilot.com/privacy#fonts",
+  "termsOfServiceUrl": "https://geoaipilot.com/terms"
+}
